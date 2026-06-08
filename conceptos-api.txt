@@ -1,0 +1,7 @@
+La ruta POST /reporte recibe información enviada por el usuario mediante una solicitud POST.
+
+Obtiene el dato mensaje desde req.body y devuelve una respuesta en formato JSON indicando que el reporte fue recibido correctamente.
+
+Esta ruta podría servir en una aplicación comunitaria para recibir reportes de problemas, alertas de seguridad, solicitudes de ayuda o mensajes enviados por los ciudadanos de manera organizada.
+
+Las APIs permiten que diferentes sistemas intercambien información de forma rápida y segura, facilitando la comunicación entre aplicaciones.

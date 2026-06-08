@@ -1,0 +1,19 @@
+Las APIs permiten que diferentes aplicaciones compartan información de manera rápida y organizada.
+
+Gracias a ellas, las comunidades pueden enviar reportes, alertas o solicitudes sin necesidad de hacerlo manualmente.
+
+Por ejemplo, un ciudadano podría reportar una emergencia desde una aplicación móvil y la información llegaría inmediatamente a un servidor.
+
+También facilitan la comunicación entre plataformas diferentes.
+
+Esto ayuda a mantener los datos actualizados y accesibles para los usuarios autorizados.
+
+Las APIs mejoran la eficiencia de los procesos y reducen errores en la transmisión de información.
+
+Además, permiten automatizar tareas y generar respuestas más rápidas.
+
+En una comunidad, esto contribuye a una mejor coordinación y atención de las necesidades de las personas.
+
+De esta manera, se fortalece la comunicación entre ciudadanos y organizaciones.
+
+Las APIs son una herramienta fundamental para el intercambio de información en la actualidad.
